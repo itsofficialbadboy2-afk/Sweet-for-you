@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>A Special Surprise 🎀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="stage1" class="container">
+        <div class="chocolate-wrapper">
+            <div class="wrapper-top">✨ SWEET SURPRISE ✨</div>
+            <h1 class="snap-pulse" style="color: white; margin-top: 50px;">Tear to open!</h1>
+            
+            <div class="slider-wrapper tear-track">
+                <div id="slider-fill"></div>
+                <div id="knob" class="slider-knob jagged-edge">✂️</div>
+                <span class="slider-text" style="color: rgba(255,255,255,0.7)">>>>>>>>>>>>>>></span>
+            </div>
+        </div>
+    </div>
+
+    <div id="stage2" class="container hidden">
+        <div class="letter-card">
+            <h2 style="color:var(--bear-dark); margin:0;">You are the sweetest girl ever Manuraa!<span class="snap-pulse" style="display:inline-block;">🍫</span></h2>
+            <p style="font-size: 17px;">One day I’ll surely buy you expensive chocolates Manuraa… lots of them… so don’t forget to brush daily and keep your teeth healthy until then… I love you… and here’s a song just for you.</p>
+
+            <div class="player-card">
+                <div class="player-top">
+                    <img src="cover.jpg" alt="Art" class="album-art">
+                    <div class="song-info">
+                        <span class="song-name">I GUESS I'M IN LOVE</span>
+                        <span class="artist-name">Clinton Kane</span>
+                    </div>
+                    <button id="playBtn" class="play-btn">▶</button>
+                </div>
+
+                <div class="progress-container" id="progressContainer">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+                <div class="time-info">
+                    <span id="currentTime">0:00</span>
+                    <span id="duration">0:00</span>
+                </div>
+
+                <div class="controls">
+                    <button id="lyricsToggleBtn" class="btn action-btn" onclick="toggleLyrics()">Show Lyrics</button>
+                    <button class="btn action-btn" onclick="window.open('https://youtu.be/SJsGISX8O8k?si=88zAS6HWEJvtC9Ru', '_blank')">Watch Video</button>
+                </div>
+
+                <div id="lyricsPanel">
+                    <strong>Lyrics:</strong><br><br>
+                    Oh I'm obsessed<br>
+                    With the way your head is laying on my chest<br>
+                    How you love the things I hate about myself that no one knows<br>
+                    But with you I see hope again<br><br>
+                    Oh I'm a mess<br>
+                    When I overthink the little things in my head<br>
+                    You seem to always help me catch my breath but then I lose it again<br>
+                    When I look at you, that's the end<br><br>
+                    And why do I get so nervous when I look into your eyes?<br>
+                    Butterflies can't stop me falling for you<br><br>
+                    And darling, this is more than anything I've felt before<br>
+                    You're everything that I want but I didn't think I'd find<br>
+                    Someone who was worth the wait of all the years of my heartbreak<br>
+                    But I know now I've found the one I love<br><br>
+                    And I love the way<br>
+                    You can never find the right things to say<br>
+                    And you can't sit still an hour in a day<br>
+                    I'm so in love, let's run away<br>
+                    Because us is enough<br><br>
+                    And why do I get so nervous when I look into your eyes?<br>
+                    And butterflies can't stop me falling for you<br><br>
+                    And darling, this is more than anything I've felt before<br>
+                    You're everything that I want but I didn't think I'd find<br>
+                    Someone who was worth the wait of all the years of my heartbreak<br>
+                    But I know now I've found the one<br><br>
+                    Come close<br>
+                    Let me be home for anything<br>
+                    Good or bad, I know it's worth it, whoa<br><br>
+                    And darling, this is more than anything I've felt before<br>
+                    You're everything that I want but I didn't think I'd find<br>
+                    Someone who was worth the wait of all the years of my heartbreak<br>
+                    But I know now I've found the one I love
+                </div>
+
+                <audio id="myAudio" src="mysong.mp3"></audio>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
